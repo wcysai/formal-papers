@@ -145,3 +145,8 @@ Including the source work (`arXiv` ID or DOI), repository path, and affected Lea
 All code and documentation in `formal-papers` and `formal-papers-<period>` are licensed under the [Apache License, Version 2.0](LICENSE). We only publish formalizations of permissively licensed works (such as CC BY, CC0, MIT, Apache-2.0, or public domain), and do not redistribute the works themselves.
 
 This is not an officially supported Google product.
+
+## Third-party proof attribution
+
+The good locally testable codes formalization adapts the Apache-2.0 proof by the
+leaneval-deepseek contributors. See [NOTICE](NOTICE).
